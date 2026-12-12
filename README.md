@@ -1,3 +1,6 @@
+## v0.16.0 — Tactical AI
+Four selectable offline bot difficulties with distinct reaction speeds, aim errors and engagement ranges. Bots pursue visible opponents, avoid firing through cover, seek health when injured, retreat or seek cover, strafe, use jetpacks to navigate obstacles and descend to lower platforms. Navigation uses local heuristics rather than full pathfinding.
+
 ## v0.15.0 — Animated characters
 Articulated running legs, landing squash, airborne poses, layered jetpack exhaust tied to host-authoritative thrust, helmet and armor details, weapon-dependent silhouettes, recoil, muzzle flashes and a local-player marker. Health stays beneath each character. Rendering culls offscreen characters. All peers need v0.15.0.
 
