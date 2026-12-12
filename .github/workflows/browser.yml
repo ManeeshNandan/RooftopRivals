@@ -21,3 +21,10 @@ jobs:
           for i in $(seq 1 20); do curl -fs http://127.0.0.1:8000/ >/dev/null && break; sleep 1; done
           node browser/smoke.cjs
           node browser/multiplayer.cjs
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: rooftop-rivals-browser-screenshots
+          path: browser-artifacts/*.png
+          if-no-files-found: warn
+          retention-days: 30
