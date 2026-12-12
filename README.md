@@ -1,3 +1,6 @@
+## v0.21.0 — Performance and stability
+Bot decisions run at 30 Hz while physics remains at 120 Hz. Host snapshots run at 20 Hz; guest input remains near 30 Hz. Exact segment collision checks replace sampled line-of-sight loops. Render resolution has a pixel budget, off-screen effects are culled, menus render at a lower rate, and completed matches stop physics. Touch and mouse input clear on lifecycle events. Actual frame rate and bandwidth improvements depend on the device and network.
+
 ## v0.20.0 — Gaming UI
 Tabbed play/profile/settings menu, compact responsive match HUD, mode-specific score, local health and jetpack meters, unlimited ammunition indicator, live knockout feed and ranked after-action results with kills, deaths and K/D. Results are match-local, not a global leaderboard. Single joystick remains unchanged.
 
