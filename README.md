@@ -3,9 +3,9 @@
 **A fast, browser-based multiplayer arena shooter.**  
 One joystick. Unlimited ammunition. Five skylines. Four ways to compete.
 
-[Play Rooftop Rivals](https://maneeshnandan.github.io/RooftopRivals/?v=1.0.1) · [Automated checks](https://github.com/ManeeshNandan/RooftopRivals/actions)
+[Play Rooftop Rivals](https://maneeshnandan.github.io/RooftopRivals/?v=1.1.0) · [Automated checks](https://github.com/ManeeshNandan/RooftopRivals/actions)
 
-> **Release status:** v1.0.1 — first public version; automated browser and local WebRTC tests passed. Physical joystick confirmation and cross-network qualification remain pending.
+> **Release status:** v1.1.0 — first public version; automated browser and local WebRTC tests passed. Physical joystick confirmation and cross-network qualification remain pending.
 
 ## Features
 
@@ -43,13 +43,12 @@ Health bars remain below characters. Jetpack fuel regenerates on landing. Landsc
 
 ### Play with friends
 
-1. Host selects mode, arena and room capacity, then creates a room.
-2. Choose **Invite player** and privately send the WebRTC offer.
-3. Guest chooses **Join room**, pastes the offer and applies it.
-4. Guest returns the generated answer; host pastes and applies it.
-5. Repeat for other guests. Choose teams, mark ready, then host starts.
+1. Host selects arena, mode and capacity, then chooses **Host multiplayer room**.
+2. Wait for the private room URL, then copy or share it.
+3. Friends open that link and automatically attempt to connect.
+4. Everyone marks ready. Host starts the match.
 
-No dedicated signaling or game server is required. The game uses public STUN for connection discovery; it has no TURN relay. Some mobile carrier, enterprise and restrictive NAT networks may prevent direct connections. Share connection codes privately because they can contain network-address information. The host is authoritative but not cheat-proof. All participants must use the same release.
+Room links use PeerJS Cloud (shared third-party signaling service), loaded from a version-pinned CDN only when using link multiplayer. The host must remain online. Game state still travels directly over WebRTC; no dedicated game server or account is required. Manual offer/answer invitations remain available as a fallback. The room link is a private bearer invitation, not authenticated access; anyone with it may attempt to join. Capacity is enforced and late joins are rejected during play. Restrictive NATs may still require TURN; no relay is included. Public signaling availability and cross-network connections are not guaranteed.
 
 ## Run locally
 
