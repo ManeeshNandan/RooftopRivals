@@ -1,6 +1,14 @@
-# Rooftop Rivals · v0.5.0
+# Rooftop Rivals · v0.6.0
 
 [Play in your browser](https://maneeshnandan.github.io/RooftopRivals/)
+
+## Multiplayer update
+- Sequenced input and state packets reject stale snapshots; remote inputs expire after 400 ms.
+- Guest player poses interpolate between host snapshots, with snapping across large jumps or round changes.
+- Round-trip latency and connection quality indicators, timeout recovery to lobby.
+- Both players must accept a rematch after an online match ends; local and bot rematches are immediate.
+- Both online peers need v0.6. Manual connection codes and public STUN remain; no relay is provided.
+- Run networking unit checks with `node --test tests/network.test.cjs`.
 
 ## Destruction update
 - Breakable rooftop segments with visible damage and falling debris; protected spawn segments remain intact.
