@@ -1,6 +1,13 @@
-# Rooftop Rivals · v0.7.0
+# Rooftop Rivals · v0.8.0
 
 [Play in your browser](https://maneeshnandan.github.io/RooftopRivals/)
+
+## Rival customization
+- Local nickname, six accent colors, three helmet styles, two armour silhouettes and three weapon finishes.
+- Expandable character preview; cosmetic selections do not affect damage or armor protection.
+- Local completed-match counts, wins and round wins (player one for shared-device duels).
+- Online peers exchange sanitized cosmetic settings; cyan/coral health bars retain team identification.
+- Profiles and statistics are stored locally, with no registration or shared leaderboard.
 
 ## World expansion
 - Five selectable arenas with distinct rooftop layouts, sky palettes and safe spawn positions.
@@ -13,7 +20,7 @@
 - Guest player poses interpolate between host snapshots, with snapping across large jumps or round changes.
 - Round-trip latency and connection quality indicators, timeout recovery to lobby.
 - Both players must accept a rematch after an online match ends; local and bot rematches are immediate.
-- Both online peers need v0.7. Manual connection codes and public STUN remain; no relay is provided.
+- Both online peers need v0.8. Manual connection codes and public STUN remain; no relay is provided.
 - Run networking unit checks with `node --test tests/network.test.cjs`.
 
 ## Destruction update
