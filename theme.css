@@ -41,3 +41,11 @@ button:focus-visible,select:focus-visible,input:focus-visible,textarea:focus-vis
 #panel input[type=range]{width:100%}#panel select{font-size:16px}
 @media(orientation:landscape) and (max-height:480px){#panel{max-width:650px}#panel h1{font-size:36px;line-height:.9}#panel h1 br{display:none}#panel h1 em{margin-left:.15em}.tagline{padding-bottom:3px}.play-actions{grid-template-columns:1fr 1fr}.play-actions #solo,.play-actions #local{grid-column:auto}.play-actions button{min-height:40px}.match-config{gap:3px 10px}.match-config select{padding:4px!important}}
 @media(max-width:390px){#panel{padding:13px}.match-config{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}.match-config label{letter-spacing:0!important}.room-card,.result-card{padding:14px}.room-player{flex-wrap:wrap}}
+
+/* RC6: absolute centering prevents legacy flex alignment from pinning the knob left. */
+#touch>#aimPad{display:block;position:relative;flex:none;padding:0;gap:0}
+#aimPad>#aimKnob{position:absolute;inset:0;margin:auto;width:42%;height:42%;transform:translate(0,0);pointer-events:none;transition:none;z-index:1}
+#aimPad span{opacity:.65;font-weight:500;pointer-events:none;-webkit-tap-highlight-color:transparent}
+#aimPad .up,#aimPad .down{left:50%;transform:translateX(-50%)}
+#aimPad .left,#aimPad .right{top:50%;transform:translateY(-50%)}
+#aimPad[data-direction~="left"] .left,#aimPad[data-direction~="right"] .right,#aimPad[data-direction~="up"] .up,#aimPad[data-direction~="down"] .down{opacity:1;color:#fff;font-weight:900}
