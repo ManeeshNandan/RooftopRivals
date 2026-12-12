@@ -1,6 +1,13 @@
-# Rooftop Rivals · v0.10.0
+# Rooftop Rivals · v0.11.0
 
 [Play in your browser](https://maneeshnandan.github.io/RooftopRivals/)
+
+## Expanded battlefield update
+- Arenas are 3300 × 900 world units with three connected districts and a player-following scrolling camera.
+- Permanent street floor and bounded map edges: falling no longer kills players; combat damage causes elimination.
+- Right joystick aims and fires automatically outside its dead zone; release to stop. Desktop mouse/fire controls retained.
+- Mini-map shows player positions and visible horizontal camera range.
+- All online participants must refresh to v0.11.0.
 
 ## Free-for-all update
 - Three-minute deathmatch for 3, 4 or 6 participants, including host; offline bot matches use the same player count.
@@ -34,7 +41,7 @@
 - Guest player poses interpolate between host snapshots, with snapping across large jumps or round changes.
 - Round-trip latency and connection quality indicators, timeout recovery to lobby.
 - Both players must accept a rematch after an online match ends; local and bot rematches are immediate.
-- All online players need v0.10. Manual connection codes and public STUN remain; no relay is provided.
+- All online players need v0.11. Manual connection codes and public STUN remain; no relay is provided.
 - Run networking unit checks with `node --test tests/network.test.cjs`.
 
 ## Destruction update
@@ -65,14 +72,14 @@
 
 The rendering remains Canvas 2D with stylized depth, not a true 3D engine.
 
-A static, stylized rooftop arena shooter. Highest elimination score after three minutes wins. Knock opponents off buildings or deplete their health.
+A static, stylized rooftop arena shooter. Highest elimination score after three minutes wins. Fight across rooftops and streets to deplete opponents’ health.
 
 ## Play
 Open `index.html` or serve the folder with `python3 -m http.server 8000`. Deploy the folder at the root of a GitHub Pages repository.
 
 - Solo: A/D movement, W jump, F fire, mouse aim and click.
 - Local duel: second player uses arrow keys and Enter.
-- Mobile: landscape recommended; touch joystick, aim pad, jump, reload and fire.
+- Mobile: landscape recommended; touch joystick, aim-and-fire pad, jetpack and reload.
 - Online: host creates an offer, shares it privately; guest pastes it and applies, shares the resulting answer; host pastes the answer and applies. No account or custom backend.
 
 Online uses WebRTC data channels and public STUN. Restrictive networks may prevent direct connection; no TURN relay is configured. Host simulates gameplay; this is not cheat-proof. Connection codes may contain network addresses, so share only with trusted players. Online mode targets up to six participants; each requires an individual direct connection to the host. This is an early development build, not a production-tested release.
