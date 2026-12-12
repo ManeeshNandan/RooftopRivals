@@ -1,0 +1,19 @@
+{
+  "name": "Rooftop Rivals",
+  "short_name": "Rivals",
+  "id": "./",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#101628",
+  "theme_color": "#101628",
+  "icons": [
+    {
+      "src": "icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ]
+}
