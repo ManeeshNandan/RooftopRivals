@@ -1,9 +1,16 @@
-# Rooftop Rivals · v0.4.0
+# Rooftop Rivals · v0.5.0
 
 [Play in your browser](https://maneeshnandan.github.io/RooftopRivals/)
 
+## Destruction update
+- Breakable rooftop segments with visible damage and falling debris; protected spawn segments remain intact.
+- Explosive environmental barrels and chain reactions.
+- Launcher area damage and knockback, including self-damage.
+- Destroyed segments lose collision and pickups on them disappear.
+- Rooftops rebuild each round; host synchronizes terrain, barrels, debris and explosion rings.
+
 ## Arsenal update
-- Four weapon classes: pistol, rifle, shotgun, launcher (direct impact).
+- Four weapon classes: pistol, rifle, shotgun, launcher (area damage).
 - Random rooftop weapon, health and ammunition pickups; weapon pickups replace the equipped weapon.
 - Magazine and reserve ammunition, manual and automatic reload, weapon HUD and color-coded projectiles.
 - Host controls pickup spawning and synchronizes inventory and items to the guest.
