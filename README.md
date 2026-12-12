@@ -3,9 +3,9 @@
 **A fast, browser-based multiplayer arena shooter.**  
 One joystick. Unlimited ammunition. Five skylines. Four ways to compete.
 
-[Play the release candidate](https://maneeshnandan.github.io/RooftopRivals/?v=1.0.0-rc.8) · [Automated checks](https://github.com/ManeeshNandan/RooftopRivals/actions)
+[Play Rooftop Rivals](https://maneeshnandan.github.io/RooftopRivals/?v=1.0.0) · [Automated checks](https://github.com/ManeeshNandan/RooftopRivals/actions)
 
-> **Release status:** v1.0.0-rc.8 — feature-complete candidate; physical mobile and cross-network multiplayer qualification pending.
+> **Release status:** v1.0.0 — first public version; automated browser and local WebRTC tests passed. Physical joystick confirmation and cross-network qualification remain pending.
 
 ## Features
 
@@ -105,7 +105,10 @@ Absolute knob centering removes the legacy flex alignment offset. Direction indi
 The browser suite exercises all eight joystick directions, automatic fire and neutral alignment after release in Chromium and WebKit portrait and landscape viewports. Actual menu, gameplay and lobby screenshots are collected in the Browser smoke workflow artifact. Gameplay and wire protocol remain unchanged. Physical joystick appearance confirmation and cross-network qualification remain pending.
 
 ## RC8 distribution
-The Release package workflow verifies that both HTML entry points reference the same version and existing local assets, runs the Node regression suite, and produces a static ZIP with SHA-256 checksum. Download from the workflow artifacts after success. No gameplay or network protocol changes. The MIT license accompanies the package. Stable tagging remains pending physical joystick verification and cross-network testing.
+The Release package workflow verifies that both HTML entry points reference the same version and existing local assets, runs the Node regression suite, and produces a static ZIP with SHA-256 checksum. Download from the workflow artifacts after success. No gameplay or network protocol changes. The MIT license accompanies the package. GitHub release tagging is separate from the versioned static build; physical joystick verification and cross-network testing remain pending.
+
+## v1.0.0 — First public build
+Feature freeze: the RC8 gameplay, network protocol and corrected joystick are retained. This version updates release metadata and documentation only. Direct WebRTC connections may fail on restrictive networks; no TURN relay or universal connectivity guarantee is provided. See GitHub Actions for validation and downloadable release packages.
 
 ## Version history
 
