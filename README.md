@@ -1,4 +1,14 @@
-# Rooftop Rivals
+# Rooftop Rivals · v0.2.0
+
+[Play in your browser](https://maneeshnandan.github.io/RooftopRivals/)
+
+## Skyline update
+- Cached sunset skyline rendering and atmospheric lighting.
+- Dimensional rooftop facades and redesigned character silhouettes.
+- Responsive glass-style lobby and labeled touch controls.
+- Cleaner peer connection teardown and cache-versioned game script.
+
+The rendering remains Canvas 2D with stylized depth, not a true 3D engine.
 
 A static, stylized rooftop arena shooter. First to five rounds wins. Knock opponents off buildings or deplete their health.
 
@@ -10,4 +20,4 @@ Open `index.html` or serve the folder with `python3 -m http.server 8000`. Deploy
 - Mobile: landscape recommended; touch movement, jump and horizontal fire.
 - Online: host creates an offer, shares it privately; guest pastes it and applies, shares the resulting answer; host pastes the answer and applies. No account or custom backend.
 
-Online uses WebRTC data channels and public STUN. Restrictive networks may prevent direct connection; no TURN relay is configured. Host simulates gameplay; this is not cheat-proof. Connection codes may contain network addresses, so share only with trusted players. Online mode is two-player only. This is an initial prototype, not a production-tested release.
+Online uses WebRTC data channels and public STUN. Restrictive networks may prevent direct connection; no TURN relay is configured. Host simulates gameplay; this is not cheat-proof. Connection codes may contain network addresses, so share only with trusted players. Online mode is two-player only. This is an early development build, not a production-tested release.
