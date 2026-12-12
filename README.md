@@ -1,3 +1,6 @@
+## v0.18.0 — Multiplayer waiting room
+Host creates a room and invites guests individually. Players select teams in team modes, mark ready, and wait for the host to start. At least two connected participants and all ready are required; team modes require both teams. Host can remove participants before starting and return to the waiting room after a match. Direct WebRTC codes remain necessary; no signaling backend or TURN relay is introduced.
+
 ## v0.17.0 — Game modes
 Free-for-all, team deathmatch and capture the flag support local, bot and online matches. Team modes disable friendly fire. Capture three flags to win early, or lead when the timer ends. Survival is offline only: defeat successive bot waves without dying during the three-minute match. Health partially restores between waves. All modes retain single-stick controls and unlimited ammunition.
 
