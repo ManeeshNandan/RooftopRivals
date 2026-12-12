@@ -1,3 +1,6 @@
+## v0.17.0 — Game modes
+Free-for-all, team deathmatch and capture the flag support local, bot and online matches. Team modes disable friendly fire. Capture three flags to win early, or lead when the timer ends. Survival is offline only: defeat successive bot waves without dying during the three-minute match. Health partially restores between waves. All modes retain single-stick controls and unlimited ammunition.
+
 ## v0.16.0 — Tactical AI
 Four selectable offline bot difficulties with distinct reaction speeds, aim errors and engagement ranges. Bots pursue visible opponents, avoid firing through cover, seek health when injured, retreat or seek cover, strafe, use jetpacks to navigate obstacles and descend to lower platforms. Navigation uses local heuristics rather than full pathfinding.
 
