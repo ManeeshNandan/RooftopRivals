@@ -1,3 +1,6 @@
+## v0.14.0 — Advanced combat
+Directional automatic melee within close range replaces the next shot, with a cooldown. Floating damage numbers, knockout animations, blast effects and cover-aware explosion damage are synchronized as bounded combat events. Single-stick movement, unlimited ammunition and safe ground remain. No dedicated grenade control added; existing launcher and explosive barrels retained.
+
 ## v0.13.0 — Connected battlefields
 Three linked districts with accessible indoor rooms, lower access corridors, bridges, catwalks and solid cover. Cover blocks shots and character movement; platform surfaces no longer act as infinitely deep projectile blockers. Original single-stick controls, unlimited fire and safe ground are retained. Physical device and multiplayer tests remain pending.
 
