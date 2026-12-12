@@ -3,9 +3,9 @@
 **A fast, browser-based multiplayer arena shooter.**  
 One joystick. Unlimited ammunition. Five skylines. Four ways to compete.
 
-[Play the release candidate](https://maneeshnandan.github.io/RooftopRivals/?v=1.0.0-rc.7) · [Automated checks](https://github.com/ManeeshNandan/RooftopRivals/actions)
+[Play the release candidate](https://maneeshnandan.github.io/RooftopRivals/?v=1.0.0-rc.8) · [Automated checks](https://github.com/ManeeshNandan/RooftopRivals/actions)
 
-> **Release status:** v1.0.0-rc.7 — feature-complete candidate; physical mobile and cross-network multiplayer qualification pending.
+> **Release status:** v1.0.0-rc.8 — feature-complete candidate; physical mobile and cross-network multiplayer qualification pending.
 
 ## Features
 
@@ -103,6 +103,9 @@ Absolute knob centering removes the legacy flex alignment offset. Direction indi
 
 ## RC7 release qualification
 The browser suite exercises all eight joystick directions, automatic fire and neutral alignment after release in Chromium and WebKit portrait and landscape viewports. Actual menu, gameplay and lobby screenshots are collected in the Browser smoke workflow artifact. Gameplay and wire protocol remain unchanged. Physical joystick appearance confirmation and cross-network qualification remain pending.
+
+## RC8 distribution
+The Release package workflow verifies that both HTML entry points reference the same version and existing local assets, runs the Node regression suite, and produces a static ZIP with SHA-256 checksum. Download from the workflow artifacts after success. No gameplay or network protocol changes. The MIT license accompanies the package. Stable tagging remains pending physical joystick verification and cross-network testing.
 
 ## Version history
 
