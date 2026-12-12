@@ -1,3 +1,6 @@
+## v0.20.0 — Gaming UI
+Tabbed play/profile/settings menu, compact responsive match HUD, mode-specific score, local health and jetpack meters, unlimited ammunition indicator, live knockout feed and ranked after-action results with kills, deaths and K/D. Results are match-local, not a global leaderboard. Single joystick remains unchanged.
+
 ## v0.19.0 — Immersive audio
 Procedurally synthesized weapon, impact, melee, knockout, pickup, footstep, jetpack and match sounds. Stereo panning and distance attenuation use the local player's position; online combat sounds derive from host events. Arena-specific ambient noise, saved volume and mute controls, gesture-based audio unlocking and a bounded audio voice count. No audio downloads or external sound assets required.
 
