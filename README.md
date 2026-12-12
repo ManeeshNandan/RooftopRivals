@@ -1,6 +1,13 @@
-# Rooftop Rivals · v0.8.0
+# Rooftop Rivals · v0.9.0
 
 [Play in your browser](https://maneeshnandan.github.io/RooftopRivals/)
+
+## Mobile and performance update
+- Movement joystick, directional aiming pad, separate jump/fire/reload buttons.
+- Auto/low/high rendering quality, live FPS display, optional sound and vibration.
+- Fullscreen where supported; preferences persist locally.
+- Web app manifest and versioned service worker cache support offline bot/local play after a successful online visit. Installation depends on browser support; online duels still require connectivity.
+- GitHub Actions checks JavaScript syntax and runs the existing unit tests. Run locally with `node --test tests/*.test.cjs`.
 
 ## Rival customization
 - Local nickname, six accent colors, three helmet styles, two armour silhouettes and three weapon finishes.
@@ -20,7 +27,7 @@
 - Guest player poses interpolate between host snapshots, with snapping across large jumps or round changes.
 - Round-trip latency and connection quality indicators, timeout recovery to lobby.
 - Both players must accept a rematch after an online match ends; local and bot rematches are immediate.
-- Both online peers need v0.8. Manual connection codes and public STUN remain; no relay is provided.
+- Both online peers need v0.9. Manual connection codes and public STUN remain; no relay is provided.
 - Run networking unit checks with `node --test tests/network.test.cjs`.
 
 ## Destruction update
@@ -58,7 +65,7 @@ Open `index.html` or serve the folder with `python3 -m http.server 8000`. Deploy
 
 - Solo: A/D movement, W jump, F fire, mouse aim and click.
 - Local duel: second player uses arrow keys and Enter.
-- Mobile: landscape recommended; touch movement, jump and horizontal fire.
+- Mobile: landscape recommended; touch joystick, aim pad, jump, reload and fire.
 - Online: host creates an offer, shares it privately; guest pastes it and applies, shares the resulting answer; host pastes the answer and applies. No account or custom backend.
 
 Online uses WebRTC data channels and public STUN. Restrictive networks may prevent direct connection; no TURN relay is configured. Host simulates gameplay; this is not cheat-proof. Connection codes may contain network addresses, so share only with trusted players. Online mode is two-player only. This is an early development build, not a production-tested release.
