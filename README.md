@@ -1,6 +1,13 @@
-# Rooftop Rivals · v0.3.0
+# Rooftop Rivals · v0.4.0
 
 [Play in your browser](https://maneeshnandan.github.io/RooftopRivals/)
+
+## Arsenal update
+- Four weapon classes: pistol, rifle, shotgun, launcher (direct impact).
+- Random rooftop weapon, health and ammunition pickups; weapon pickups replace the equipped weapon.
+- Magazine and reserve ammunition, manual and automatic reload, weapon HUD and color-coded projectiles.
+- Host controls pickup spawning and synchronizes inventory and items to the guest.
+- Reload with R (player one), Down Arrow (player two), or the touch reload button.
 
 ## Combat physics update
 - Buffered jumping and 105 ms coyote time.
