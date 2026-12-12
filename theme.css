@@ -32,3 +32,12 @@ body{background:var(--ink);accent-color:var(--emerald)}
 #aimPad .knob{background:#f9ebd7c9;border:1px solid var(--emerald)}
 #aimPad span{color:var(--ivory)}
 button:focus-visible,select:focus-visible,input:focus-visible,textarea:focus-visible{outline:2px solid var(--accent-dark);outline-offset:2px}
+
+/* RC3: safe areas, compact landscape and accessible tap targets. */
+#roomMessage:empty{display:none}#roomMessage{color:var(--accent-dark);font-weight:700}
+#menu,#roomLobby,#results{padding-top:max(12px,env(safe-area-inset-top));padding-bottom:max(12px,env(safe-area-inset-bottom));padding-left:max(12px,env(safe-area-inset-left));padding-right:max(12px,env(safe-area-inset-right))}
+#panel,.room-card,.result-card{max-height:calc(100dvh - max(24px,env(safe-area-inset-top) + env(safe-area-inset-bottom)));overscroll-behavior:contain;touch-action:pan-y}
+.room-player strong{min-width:0;overflow-wrap:anywhere}.room-actions button,.result-actions button{min-height:44px}
+#panel input[type=range]{width:100%}#panel select{font-size:16px}
+@media(orientation:landscape) and (max-height:480px){#panel{max-width:650px}#panel h1{font-size:36px;line-height:.9}#panel h1 br{display:none}#panel h1 em{margin-left:.15em}.tagline{padding-bottom:3px}.play-actions{grid-template-columns:1fr 1fr}.play-actions #solo,.play-actions #local{grid-column:auto}.play-actions button{min-height:40px}.match-config{gap:3px 10px}.match-config select{padding:4px!important}}
+@media(max-width:390px){#panel{padding:13px}.match-config{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}.match-config label{letter-spacing:0!important}.room-card,.result-card{padding:14px}.room-player{flex-wrap:wrap}}
