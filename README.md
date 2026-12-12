@@ -1,3 +1,6 @@
+## v0.19.0 — Immersive audio
+Procedurally synthesized weapon, impact, melee, knockout, pickup, footstep, jetpack and match sounds. Stereo panning and distance attenuation use the local player's position; online combat sounds derive from host events. Arena-specific ambient noise, saved volume and mute controls, gesture-based audio unlocking and a bounded audio voice count. No audio downloads or external sound assets required.
+
 ## v0.18.0 — Multiplayer waiting room
 Host creates a room and invites guests individually. Players select teams in team modes, mark ready, and wait for the host to start. At least two connected participants and all ready are required; team modes require both teams. Host can remove participants before starting and return to the waiting room after a match. Direct WebRTC codes remain necessary; no signaling backend or TURN relay is introduced.
 
