@@ -2,7 +2,7 @@ const {chromium}=require('playwright');
 const assert=require('node:assert/strict');
 (async()=>{const browser=await chromium.launch({headless:true});try{
  const host=await browser.newPage(),guest=await browser.newPage(),errors=[];
- for(const p of [host,guest]){p.on('pageerror',e=>errors.push(e.message));await p.goto('http://127.0.0.1:8000/');await p.locator('#solo').waitFor();await p.evaluate(()=>{connection=()=>new RTCPeerConnection({iceServers:[]});});}
+ for(const p of [host,guest]){p.on('pageerror',e=>errors.push(e.message));await p.goto('http://127.0.0.1:8000/');await p.locator('#solo').waitFor();await p.evaluate(()=>{connection=()=>new RTCPeerConnection({iceServers:[]});openLinkRoom=()=>{};});}
  await host.locator('#gameMode').selectOption('team');await host.locator('#host').click();await host.locator('#roomInvite').click();
  await host.waitForFunction(()=>document.getElementById('code').value.includes('"offer"'),{},{timeout:15000});
  const offer=await host.locator('#code').inputValue();await guest.locator('#join').click();await guest.locator('#code').fill(offer);await guest.locator('#apply').click();
