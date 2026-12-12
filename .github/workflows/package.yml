@@ -1,0 +1,39 @@
+name: Release package
+on:
+  push:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  package:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - run: |
+          for f in *.js; do node --check "$f"; done
+          node --test tests/*.test.cjs
+      - run: |
+          python3 - <<'PY'
+          import pathlib, re, zipfile, hashlib
+          root = pathlib.Path('.')
+          html = (root/'index.html').read_text()
+          assert html == (root/'play-0123.html').read_text(), 'Entry points diverged'
+          version = re.search(r'id="version">V([^ ]+)', html).group(1)
+          assets = re.findall(r'(?:src|href)="([^"?]+)\?v=([^"]+)"', html)
+          assert assets and all(v == version and (root/p).is_file() for p,v in assets), 'Invalid or stale versioned assets'
+          files = {'index.html','play-0123.html','LICENSE','README.md','sw.js'} | {p for p,v in assets}
+          out = pathlib.Path('dist')
+          out.mkdir(exist_ok=True)
+          z = out / ('RooftopRivals-' + version + '.zip')
+          with zipfile.ZipFile(z,'w',zipfile.ZIP_DEFLATED) as archive:
+              for name in sorted(files):
+                  archive.write(root/name,name)
+          (out/'SHA256SUMS.txt').write_text(hashlib.sha256(z.read_bytes()).hexdigest()+'  '+z.name+'\n')
+          PY
+      - uses: actions/upload-artifact@v4
+        with:
+          name: rooftop-rivals-release-package
+          path: dist/
