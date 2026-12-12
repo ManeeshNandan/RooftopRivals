@@ -2,7 +2,7 @@
 const RivalAI=(()=>{
 const levels={easy:{reaction:.55,error:110,range:420,lead:0,heal:25,cover:false,strafe:false},normal:{reaction:.28,error:55,range:650,lead:.45,heal:45,cover:true,strafe:false},hard:{reaction:.15,error:27,range:850,lead:.8,heal:60,cover:true,strafe:true},expert:{reaction:.09,error:12,range:1000,lead:1,heal:70,cover:true,strafe:true}};
 const distance=(a,b)=>Math.hypot(a.x-b.x,a.y-b.y);
-function decide(p,players,drops,walls,platforms,level,dt,visible,random=Math.random){
+function decide(p,players,drops,walls,platforms,level,dt,visible,random=Math.random,objective=null){
  const cfg=levels[level]||levels.normal;
  const enemies=players.filter(q=>q&&q.id!==p.id&&!q.down);
  const target=enemies.reduce((best,q)=>!best||distance(p,q)<distance(p,best)?q:best,null);
@@ -20,7 +20,7 @@ function decide(p,players,drops,walls,platforms,level,dt,visible,random=Math.ran
    goal=safe[0]||{x:p.x-Math.sign(target.x-p.x)*220,y:p.y};state=safe.length?'COVER':'RETREAT';
   }else if(seen&&dist<240){goal={x:p.x+(cfg.strafe?-Math.sign(target.x-p.x)*100:0),y:p.y};state='ENGAGE';}
   else if(seen&&dist<cfg.range*.7&&cfg.strafe){goal={x:p.x+(random()<.5?-1:1)*120,y:p.y};state='STRAFE';}
-  p.aiGoal=goal;p.aiState=state;
+  if(objective){goal={x:objective.x,y:objective.y};state='OBJECTIVE';}p.aiGoal=goal;p.aiState=state;
   const lead=Math.min(.65,dist/850)*cfg.lead;
   p.aiAim={x:target.x+(target.vx||0)*lead+(random()-.5)*cfg.error,y:target.y-22+(target.vy||0)*lead+(random()-.5)*cfg.error};
  }
