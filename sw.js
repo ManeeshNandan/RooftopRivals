@@ -1,5 +1,3 @@
 'use strict';
-const CACHE='rr-v0.12.2', ROOT=new URL('./',self.location.href), ASSETS=['./','index.html','game.js?v=0.12.2','net.js?v=0.12.2','world.js?v=0.12.2','profile.js?v=0.12.2','manifest.webmanifest','icon.svg'];
-self.addEventListener('install',e=>e.waitUntil(caches.open(CACHE).then(c=>c.addAll(ASSETS.map(a=>new Request(new URL(a,ROOT),{cache:'reload'})))).then(()=>self.skipWaiting())));
-self.addEventListener('activate',e=>e.waitUntil(caches.keys().then(keys=>Promise.all(keys.filter(k=>k.startsWith('rr-')&&k!==CACHE).map(k=>caches.delete(k)))).then(()=>self.clients.claim())));
-self.addEventListener('fetch',e=>{const u=new URL(e.request.url);if(e.request.method!=='GET'||u.origin!==ROOT.origin||!u.pathname.startsWith(ROOT.pathname))return;if(e.request.mode==='navigate'){e.respondWith(fetch(e.request,{cache:'no-store'}).then(async r=>{if(!r.ok)throw Error('Navigation unavailable');return r;}).catch(()=>caches.match(new URL('index.html',ROOT))));return;}if(!ASSETS.some(a=>new URL(a,ROOT).href===u.href))return;e.respondWith(fetch(e.request,{cache:'no-cache'}).then(async r=>{if(!r.ok)throw Error('Asset unavailable');const c=await caches.open(CACHE);await c.put(e.request,r.clone());return r;}).catch(()=>caches.match(e.request)));});
+self.addEventListener('install',e=>e.waitUntil(self.skipWaiting()));
+self.addEventListener('activate',e=>e.waitUntil((async()=>{for(const k of await caches.keys())if(k.startsWith('rr-'))await caches.delete(k);await self.clients.claim();await self.registration.unregister();})()));
