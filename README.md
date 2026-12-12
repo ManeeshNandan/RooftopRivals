@@ -1,13 +1,19 @@
-# Rooftop Rivals · v0.6.0
+# Rooftop Rivals · v0.7.0
 
 [Play in your browser](https://maneeshnandan.github.io/RooftopRivals/)
+
+## World expansion
+- Five selectable arenas with distinct rooftop layouts, sky palettes and safe spawn positions.
+- Thunder City rain and lightning; Frozen Skyline snow and reduced ground braking; Industrial Inferno embers and cycling damage zones.
+- Host-selected map synchronized to guests; map persists across rounds and rematches.
+- Run world checks with `node --test tests/world.test.cjs`.
 
 ## Multiplayer update
 - Sequenced input and state packets reject stale snapshots; remote inputs expire after 400 ms.
 - Guest player poses interpolate between host snapshots, with snapping across large jumps or round changes.
 - Round-trip latency and connection quality indicators, timeout recovery to lobby.
 - Both players must accept a rematch after an online match ends; local and bot rematches are immediate.
-- Both online peers need v0.6. Manual connection codes and public STUN remain; no relay is provided.
+- Both online peers need v0.7. Manual connection codes and public STUN remain; no relay is provided.
 - Run networking unit checks with `node --test tests/network.test.cjs`.
 
 ## Destruction update
