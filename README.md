@@ -1,6 +1,12 @@
-# Rooftop Rivals · v0.2.0
+# Rooftop Rivals · v0.3.0
 
 [Play in your browser](https://maneeshnandan.github.io/RooftopRivals/)
+
+## Combat physics update
+- Buffered jumping and 105 ms coyote time.
+- Rooftop-aware bot navigation and predictive aim with controlled inaccuracy.
+- Landing particles, recoil, hit flashes and rotating knockout bodies.
+- Brief slow-motion knockout animation; host synchronizes character pose fields.
 
 ## Skyline update
 - Cached sunset skyline rendering and atmospheric lighting.
