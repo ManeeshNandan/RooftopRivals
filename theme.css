@@ -1,0 +1,34 @@
+/* Ivory / emerald / vermilion — shared application skin. */
+:root{color-scheme:light;--ivory:#f9ebd7;--emerald:#046a38;--vermilion:#e34222;--ink:#123b2b;--paper:#fff7e9;--line:#b9bda1;--accent-dark:#b93018}
+body{background:var(--ink);accent-color:var(--emerald)}
+#menu{background:linear-gradient(100deg,#123b2bf0,#123b2b62);padding:clamp(12px,4vw,54px)}
+#panel,.room-card,.result-card{color:var(--ink);background:var(--ivory);border:2px solid var(--emerald);border-radius:5px;box-shadow:7px 7px 0 #123b2b,0 20px 60px #071d1666;backdrop-filter:none}
+#panel h1{font-weight:950;letter-spacing:-.075em;color:var(--emerald);text-shadow:2px 2px 0 #c6c5a5}
+#panel h1 em{color:var(--vermilion);text-shadow:none}
+#panel small,.room-card small,.result-card small{color:var(--emerald);letter-spacing:2px;font-weight:800}
+#panel p,.room-card p,.result-card p{color:var(--ink)}
+.tagline{color:var(--emerald)!important;font-weight:700;border-bottom:1px solid var(--line);padding-bottom:10px}
+#panel button,.room-card button,.result-card button,#hud button{background:var(--emerald);color:var(--ivory);border:1px solid var(--emerald);border-radius:5px;box-shadow:none}
+#panel button:not(.primary){background:var(--paper);color:var(--emerald);border:1px solid var(--emerald)}
+#panel button:not(.primary):hover{background:#dce2ca}
+#panel button.primary,.result-card button.primary,#roomStart{background:var(--vermilion);color:#1b210f;border-color:var(--vermilion);box-shadow:none;font-weight:900}
+#panel button.primary:hover,.result-card button.primary:hover,#roomStart:hover{background:#f05b3a}
+.menu-tabs button[aria-selected=true]{background:var(--emerald)!important;color:var(--ivory)!important;border-color:var(--emerald)!important}
+#panel label,.match-config label,.profile-fields label{color:var(--ink)!important;font-weight:650}
+#panel select,#panel input:not([type=checkbox]):not([type=range]),#panel textarea,#roomTeam{background:var(--paper)!important;color:var(--ink)!important;border:1px solid var(--line)!important;border-radius:4px}
+#customize,#settings{background:var(--paper);border:1px solid var(--line);border-radius:5px}
+#customize summary,#settings summary,#profile-stats,#version,#status{color:var(--emerald)}
+#profile-preview{background:#163d2d;border-radius:4px}
+#roomLobby,#results{background:#123b2bd9}
+.room-player,.result-card td,.result-card th{border-bottom:1px solid var(--line)}
+.room-player span{font-weight:800}
+.result-card tr.you{background:#046a3814;color:var(--emerald)}
+#resultAgain[hidden],#resultWait[hidden]{display:none!important}
+#hud button,#netStatus,.match-top,.personal,#killFeed div{background:#123b2bf2;border:1px solid #f9ebd780;color:var(--ivory);border-radius:5px}
+.match-top strong,.match-top span,#hudWeapon,#hudRespawn,#fullscreenHint,#fps{color:var(--ivory)}
+.meter i{background:#f9ebd73d}.meter i b{background:#7fda97}.meter.fuel i b{background:#f4bd69}
+#killFeed .own-kill{color:#b7f0c4}
+#aimPad.stick{background:#046a3866;border:2px solid #f9ebd7b0}
+#aimPad .knob{background:#f9ebd7c9;border:1px solid var(--emerald)}
+#aimPad span{color:var(--ivory)}
+button:focus-visible,select:focus-visible,input:focus-visible,textarea:focus-visible{outline:2px solid var(--accent-dark);outline-offset:2px}
