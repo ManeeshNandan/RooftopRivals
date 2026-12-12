@@ -7,6 +7,8 @@ const RivalRooms=(()=>{
  function fromLink(base){return new URLSearchParams(new URL(base).hash.slice(1)).get('room');}
  function adapt(conn){const ch={onopen:null,onclose:null,onmessage:null,get readyState(){return conn.open?'open':'connecting'},get bufferedAmount(){return conn.dataChannel?.bufferedAmount||0},send(s){conn.send(s)}};
  conn.on('open',()=>ch.onopen?.());conn.on('data',data=>ch.onmessage?.({data}));conn.on('close',()=>ch.onclose?.());conn.on('error',()=>ch.onclose?.());return ch;}
+ let loading;
+ function load(){if(typeof Peer==='function')return Promise.resolve();if(loading)return loading;loading=new Promise((resolve,reject)=>{const script=document.createElement('script');script.src='https://cdn.jsdelivr.net/npm/peerjs@1.5.5/dist/peerjs.min.js';const timer=setTimeout(()=>{script.remove();reject(Error('Room service library timed out. Retry or use manual invitation.'));},12000);script.onload=()=>{clearTimeout(timer);if(typeof Peer==='function')resolve();else reject(Error('Room library unavailable'));};script.onerror=()=>{clearTimeout(timer);script.remove();reject(Error('Could not load room service. Retry or use manual invitation.'));};document.head.append(script);}).catch(e=>{loading=null;throw e;});return loading;}
  function peer(room){if(typeof Peer!=='function')throw Error('Room service unavailable. Reload or use manual invitation.');return new Peer(room,{debug:0,config:{iceServers:[{urls:['stun:stun.l.google.com:19302','stun:stun1.l.google.com:19302']}]}});}
- return {valid,id,link,fromLink,adapt,peer};
+ return {valid,id,link,fromLink,adapt,peer,load};
 })();if(typeof module!=='undefined')module.exports=RivalRooms;
