@@ -5,6 +5,7 @@ function boot(){
  const noop=()=>{};const gradient={addColorStop:noop};const ctx=new Proxy({createLinearGradient:()=>gradient,createRadialGradient:()=>gradient,measureText:()=>({width:10})},{get:(o,k)=>k in o?o[k]:noop});
  function element(){return {value:'',style:{setProperty:noop},dataset:{},hidden:false,checked:false,textContent:'',classList:{add:noop,remove:noop,toggle:noop,contains:()=>false},getBoundingClientRect:()=>({width:844,height:390,left:0,top:0}),getContext:()=>ctx,addEventListener:noop,setAttribute:noop,replaceChildren:noop,append:noop,appendChild:noop,click:noop,hasPointerCapture:()=>false};}
  for(const m of html.matchAll(/\bid="([^"]+)"/g))elements.set(m[1],element());
+ elements.get('aimPad').getBoundingClientRect=()=>({width:110,height:110,left:0,top:0});
  Object.assign(elements.get('arena'),{value:'sunset'});elements.get('roomSize').value='4';elements.get('botDifficulty').value='normal';elements.get('gameMode').value='ffa';
  let now=0;const doc={getElementById:id=>{assert.ok(elements.has(id),'Missing DOM id '+id);return elements.get(id);},createElement:element,querySelectorAll:()=>[],querySelector:()=>element(),addEventListener:noop,body:element(),documentElement:element(),hidden:false};
  const sandbox={document:doc,navigator:{maxTouchPoints:0},devicePixelRatio:1,performance:{now:()=>now},localStorage:{getItem:()=>null,setItem:noop},addEventListener:noop,requestAnimationFrame:cb=>frames.push(cb),setTimeout,clearTimeout,console};sandbox.window=sandbox;vm.createContext(sandbox);
