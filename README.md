@@ -1,3 +1,6 @@
+## v0.13.0 — Connected battlefields
+Three linked districts with accessible indoor rooms, lower access corridors, bridges, catwalks and solid cover. Cover blocks shots and character movement; platform surfaces no longer act as infinitely deep projectile blockers. Original single-stick controls, unlimited fire and safe ground are retained. Physical device and multiplayer tests remain pending.
+
 # Rooftop Rivals · v0.12.1
 
 [Play in your browser](https://maneeshnandan.github.io/RooftopRivals/)
