@@ -3,9 +3,9 @@
 **A fast, browser-based multiplayer arena shooter.**  
 One joystick. Unlimited ammunition. Five skylines. Four ways to compete.
 
-[Play Rooftop Rivals](https://maneeshnandan.github.io/RooftopRivals/?v=1.1.0) · [Automated checks](https://github.com/ManeeshNandan/RooftopRivals/actions)
+[Play Rooftop Rivals](https://maneeshnandan.github.io/RooftopRivals/?v=1.1.1) · [Automated checks](https://github.com/ManeeshNandan/RooftopRivals/actions)
 
-> **Release status:** v1.1.0 — first public version; automated browser and local WebRTC tests passed. Physical joystick confirmation and cross-network qualification remain pending.
+> **Release status:** v1.1.1 — first public version; automated browser and local WebRTC tests passed. Physical joystick confirmation and cross-network qualification remain pending.
 
 ## Features
 
@@ -111,6 +111,9 @@ Feature freeze: the RC8 gameplay, network protocol and corrected joystick are re
 
 ## v1.0.1 — Invitation usability hotfix
 Guided offer/answer exchange, native share when available, additional STUN endpoint, longer ICE gathering window and visible connection-failure feedback. Direct cross-network connections still depend on NAT and firewall conditions; no TURN relay is configured. Keep both pages open and use the same Wi-Fi to isolate connectivity problems.
+
+## v1.1.1 — Room joining hotfix
+Versioned query links, explicit guest PeerJS initialization, JSON transport, retained room URL and retry button. Older fragment invitations remain readable. The default PeerJS ICE configuration is retained; cross-network connection is not guaranteed.
 
 ## Version history
 
