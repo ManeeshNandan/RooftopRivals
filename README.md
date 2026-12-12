@@ -1,3 +1,6 @@
+## v0.15.0 — Animated characters
+Articulated running legs, landing squash, airborne poses, layered jetpack exhaust tied to host-authoritative thrust, helmet and armor details, weapon-dependent silhouettes, recoil, muzzle flashes and a local-player marker. Health stays beneath each character. Rendering culls offscreen characters. All peers need v0.15.0.
+
 ## v0.14.0 — Advanced combat
 Directional automatic melee within close range replaces the next shot, with a cooldown. Floating damage numbers, knockout animations, blast effects and cover-aware explosion damage are synchronized as bounded combat events. Single-stick movement, unlimited ammunition and safe ground remain. No dedicated grenade control added; existing launcher and explosive barrels retained.
 
