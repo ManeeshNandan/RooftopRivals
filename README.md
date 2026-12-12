@@ -1,19 +1,24 @@
-# Rooftop Rivals · v0.12.0
+# Rooftop Rivals · v0.12.1
 
 [Play in your browser](https://maneeshnandan.github.io/RooftopRivals/)
+
+## Mobile hotfix v0.12.1
+- Joystick starts neutral at the actual touch origin and resets on global touch end/cancel, pointer release, backgrounding and resizing.
+- Portrait and landscape use an aspect-aware camera without letterbox gaps.
+- Horizontal velocity clears when reaching the world boundary.
 
 ## Single-stick update
 - One right-side mobile joystick: up activates the jetpack, down descends or drops through rooftop platforms, left/right moves and fires; diagonals combine actions.
 - Unlimited ammunition for all weapons; no reload or ammunition pickups.
 - Health bar beneath each character, colored by remaining health.
-- All players must use v0.12.0.
+- All players must use v0.12.1.
 
 ## Expanded battlefield update
 - Arenas are 3300 × 900 world units with three connected districts and a player-following scrolling camera.
 - Permanent street floor and bounded map edges: falling no longer kills players; combat damage causes elimination.
 - Right joystick aims and fires automatically outside its dead zone; release to stop. Desktop mouse/fire controls retained.
 - Mini-map shows player positions and visible horizontal camera range.
-- All online participants must refresh to v0.12.0.
+- All online participants must refresh to v0.12.1.
 
 ## Free-for-all update
 - Three-minute deathmatch for 3, 4 or 6 participants, including host; offline bot matches use the same player count.
