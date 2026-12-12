@@ -1,6 +1,13 @@
-# Rooftop Rivals · v0.9.0
+# Rooftop Rivals · v0.10.0
 
 [Play in your browser](https://maneeshnandan.github.io/RooftopRivals/)
+
+## Free-for-all update
+- Three-minute deathmatch for 3, 4 or 6 participants, including host; offline bot matches use the same player count.
+- Host invites each remote player separately using WebRTC offer/answer codes. Invite Player opens the next invitation. The match pauses while the host invitation is open. No automatic matchmaking or relay.
+- Hold jump to use jetpack fuel, which recharges on rooftops. Eliminated players respawn after three seconds with two seconds of protection.
+- Kill/death scoreboard, kill credit for recent knockback, compact mobile controls and gesture zoom mitigation.
+- Local two-player keyboard mode remains available. Online and mobile device qualification is pending.
 
 ## Mobile and performance update
 - Movement joystick, directional aiming pad, separate jump/fire/reload buttons.
@@ -27,7 +34,7 @@
 - Guest player poses interpolate between host snapshots, with snapping across large jumps or round changes.
 - Round-trip latency and connection quality indicators, timeout recovery to lobby.
 - Both players must accept a rematch after an online match ends; local and bot rematches are immediate.
-- Both online peers need v0.9. Manual connection codes and public STUN remain; no relay is provided.
+- All online players need v0.10. Manual connection codes and public STUN remain; no relay is provided.
 - Run networking unit checks with `node --test tests/network.test.cjs`.
 
 ## Destruction update
@@ -58,7 +65,7 @@
 
 The rendering remains Canvas 2D with stylized depth, not a true 3D engine.
 
-A static, stylized rooftop arena shooter. First to five rounds wins. Knock opponents off buildings or deplete their health.
+A static, stylized rooftop arena shooter. Highest elimination score after three minutes wins. Knock opponents off buildings or deplete their health.
 
 ## Play
 Open `index.html` or serve the folder with `python3 -m http.server 8000`. Deploy the folder at the root of a GitHub Pages repository.
@@ -68,4 +75,4 @@ Open `index.html` or serve the folder with `python3 -m http.server 8000`. Deploy
 - Mobile: landscape recommended; touch joystick, aim pad, jump, reload and fire.
 - Online: host creates an offer, shares it privately; guest pastes it and applies, shares the resulting answer; host pastes the answer and applies. No account or custom backend.
 
-Online uses WebRTC data channels and public STUN. Restrictive networks may prevent direct connection; no TURN relay is configured. Host simulates gameplay; this is not cheat-proof. Connection codes may contain network addresses, so share only with trusted players. Online mode is two-player only. This is an early development build, not a production-tested release.
+Online uses WebRTC data channels and public STUN. Restrictive networks may prevent direct connection; no TURN relay is configured. Host simulates gameplay; this is not cheat-proof. Connection codes may contain network addresses, so share only with trusted players. Online mode targets up to six participants; each requires an individual direct connection to the host. This is an early development build, not a production-tested release.
