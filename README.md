@@ -3,9 +3,9 @@
 **A fast, browser-based multiplayer arena shooter.**  
 One joystick. Unlimited ammunition. Five skylines. Four ways to compete.
 
-[Play the release candidate](https://maneeshnandan.github.io/RooftopRivals/?v=1.0.0-rc.4) · [Automated checks](https://github.com/ManeeshNandan/RooftopRivals/actions)
+[Play the release candidate](https://maneeshnandan.github.io/RooftopRivals/?v=1.0.0-rc.5) · [Automated checks](https://github.com/ManeeshNandan/RooftopRivals/actions)
 
-> **Release status:** v1.0.0-rc.4 — feature-complete candidate; physical mobile and cross-network multiplayer qualification pending.
+> **Release status:** v1.0.0-rc.5 — feature-complete candidate; physical mobile and cross-network multiplayer qualification pending.
 
 ## Features
 
@@ -94,6 +94,9 @@ Warm Ivory `#F9EBD7`, Emerald Green `#046A38` and Vermilion `#E34222`. The share
 
 ## RC4 hardening
 Incoming host snapshots are checked for bounded arrays, finite player coordinates and valid scores. Controls are cleared on match reset and lobby entry. Browser tests run on Chromium and WebKit; physical device and cross-network qualification remain pending.
+
+## RC5 multiplayer qualification
+Reject stale room generations, malformed rosters and messages from retired channels. Browser integration coverage exercises direct WebRTC connections on a single CI host, not cross-network connectivity.
 
 ## Version history
 
